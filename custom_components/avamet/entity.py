@@ -1,6 +1,7 @@
 """Base entity for the AVAMET integration."""
 from __future__ import annotations
 
+from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from .const import DOMAIN
@@ -21,9 +22,9 @@ class AvametEntity(CoordinatorEntity[AvametDataUpdateCoordinator]):
         display_name = station_name if station_name else f"AVAMET Station {self.station_id}"
         model = getattr(self.coordinator, "metadata", {}).get("model") or "Station"
         
-        self._attr_device_info = {
-            "identifiers": {(DOMAIN, self.station_id)},
-            "name": display_name,
-            "manufacturer": "AVAMET",
-            "model": model,
-        }
+        self._attr_device_info = DeviceInfo(
+            identifiers={(DOMAIN, self.station_id)},
+            name=display_name,
+            manufacturer="AVAMET",
+            model=model,
+        )
