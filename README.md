@@ -2,6 +2,7 @@
 
 This custom component for Home Assistant integrates real-time weather data and camera images from [AVAMET](https://www.avamet.org) (Associació Valenciana de Meteorologia).
 
+<!-- ha-marketplace:exclude-start -->
 [![Open Marketplace Repository on My HA][marketplace-badge]][marketplace-link]
 [![Add Integration to My HA][integration-badge]][integration-link]
 
@@ -9,12 +10,14 @@ This custom component for Home Assistant integrates real-time weather data and c
 [marketplace-link]: https://my.home-assistant.io/redirect/marketplace_repository/?owner=ArnyminerZ&repository=ha-avamet&category=integration
 [integration-badge]: https://my.home-assistant.io/badges/config_flow_start.svg
 [integration-link]: https://my.home-assistant.io/redirect/config_flow_start/?domain=avamet
+<!-- ha-marketplace:exclude-end -->
 
 ## Features
 
 - **Weather Entity**: Provides temperature, humidity, pressure, and wind speed from the station.
 - **Camera Entity**: Optionally adds a camera if the configured AVAMET station has a webcam.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Marketplace (Recommended)
@@ -36,6 +39,8 @@ Starting with Home Assistant **2026.11**, HACS is called the **Marketplace**. Th
 2. Copy the `custom_components/avamet` directory into your Home Assistant's `config/custom_components/` directory.
 3. Restart Home Assistant.
 4. Set up the integration from **Settings > Devices & Services > Add Integration**.
+
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
