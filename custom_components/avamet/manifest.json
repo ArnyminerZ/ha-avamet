@@ -4,6 +4,7 @@
   "categories": ["weather_alerts"],
   "codeowners": [],
   "config_flow": true,
+  "connectivity": ["cloud"],
   "dependencies": [],
   "documentation": "https://www.avamet.org/",
   "integration_type": "device",
